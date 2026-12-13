@@ -1,0 +1,82 @@
+{
+  "v": 1,
+  "games": [
+    {
+      "id": "survivor-game",
+      "order": 10,
+      "name": {
+        "en": "Sugar Swarm",
+        "ru": "Sugar Swarm"
+      },
+      "icon": "games/survivor-game.png",
+      "app_store": "6842412853",
+      "google_play": ""
+    },
+    {
+      "id": "sand-game",
+      "order": 20,
+      "name": {
+        "en": "Sandberry",
+        "ru": "Sandberry"
+      },
+      "icon": "games/sand-game.png",
+      "app_store": "",
+      "google_play": ""
+    },
+    {
+      "id": "words-game",
+      "order": 30,
+      "name": {
+        "en": "Words Game Offline",
+        "ru": "Игра в слова Offline"
+      },
+      "icon": "games/words-game.png",
+      "app_store": "6768779867",
+      "google_play": ""
+    },
+    {
+      "id": "quiz-countries",
+      "order": 40,
+      "name": {
+        "en": "Flags Quiz: Around the World",
+        "ru": "Флаги мира: квиз"
+      },
+      "icon": "games/quiz-countries.png",
+      "app_store": "1453222715",
+      "google_play": ""
+    },
+    {
+      "id": "quiz-fruits",
+      "order": 50,
+      "name": {
+        "en": "Fruits & Vegetables Quiz",
+        "ru": "Фрукты и овощи: квиз"
+      },
+      "icon": "games/quiz-fruits.png",
+      "app_store": "1454133208",
+      "google_play": ""
+    },
+    {
+      "id": "quiz-states",
+      "order": 60,
+      "name": {
+        "en": "US States Quiz: Road Trip",
+        "ru": "Штаты США: квиз"
+      },
+      "icon": "games/quiz-states.png",
+      "app_store": "1453606661",
+      "google_play": ""
+    },
+    {
+      "id": "quiz-presidents",
+      "order": 70,
+      "name": {
+        "en": "US Presidents Quiz: Archives",
+        "ru": "Президенты США: архивы"
+      },
+      "icon": "games/quiz-presidents.png",
+      "app_store": "1454923331",
+      "google_play": ""
+    }
+  ]
+}
