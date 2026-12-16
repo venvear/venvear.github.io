@@ -4,21 +4,51 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Sandberry</title>
-    <meta name="description" content="A cosy sand-pouring puzzle for iPhone, iPad, and Android: place jars of colourful sand on the shelf, let matching sand pour into neighbours, and paint a pixel fruit when a jar is full of one colour.">
+    <meta name="description" content="A calm sand-pouring puzzle. Pour matching colours between jars and use each full jar to paint a pixel fruit.">
     <link rel="canonical" href="https://venvear.github.io/sandberry/">
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="../store-buttons.css">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://venvear.github.io/sandberry/">
+    <meta property="og:title" content="Sandberry">
+    <meta property="og:description" content="A calm sand-pouring puzzle. Pour matching colours between jars and use each full jar to paint a pixel fruit.">
+    <meta property="og:image" content="https://venvear.github.io/games/sand-game.png">
+    <meta property="og:image:alt" content="Sandberry app icon">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "url": "https://venvear.github.io/sandberry/",
+        "inLanguage": "en",
+        "name": "Sandberry",
+        "mainEntity": {
+          "@type": "VideoGame",
+          "@id": "https://venvear.github.io/sandberry/#game",
+          "url": "https://venvear.github.io/sandberry/",
+          "name": "Sandberry",
+          "description": "A calm sand-pouring puzzle. Pour matching colours between jars and use each full jar to paint a pixel fruit.",
+          "image": "https://venvear.github.io/games/sand-game.png",
+          "gamePlatform": [
+            "Android"
+          ],
+          "sameAs": [
+            "https://play.google.com/store/apps/details?id=com.venvear.sandjam"
+          ]
+        }
+      }
+    </script>
   </head>
   <body>
     <main class="page">
+      <nav class="game-back" aria-label="Games"><a href="../#games">All games</a></nav>
       <section class="hero">
         <img class="icon" src="assets/app-icon.png" alt="Sandberry app icon">
         <div>
           <h1>Sandberry</h1>
-          <p class="muted">A cosy sand-pouring puzzle for iPhone, iPad, and Android: place jars of colourful sand on the shelf, let matching sand pour into neighbours, and paint a pixel fruit when a jar is full of one colour.</p>
-          <div class="actions">
-            <span class="button">Coming soon to the App Store</span>
-            <a class="button secondary" href="support/index.html">Support</a>
-            <a class="button secondary" href="privacy/index.html">Privacy</a>
+          <p class="muted">A calm sand-pouring puzzle. Pour matching colours between jars and use each full jar to paint a pixel fruit.</p>
+          <div class="actions store-links" role="group" aria-label="Game stores">
+            <span class="button store-button store-coming-soon">App Store <small>Coming soon</small></span>
+            <a class="button store-button" href="https://play.google.com/store/apps/details?id=com.venvear.sandjam">Google Play</a>
           </div>
         </div>
       </section>

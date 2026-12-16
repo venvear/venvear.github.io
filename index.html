@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="dark" />
   <meta name="theme-color" content="#090b16" />
-  <meta name="description" content="iPhone and iPad games by Andrii Raievnov — arcade, sand puzzle, word puzzles, geography quizzes, and picture quizzes." />
+  <meta name="description" content="Mobile games by Andrii Raievnov — arcade, sand puzzle, word puzzles, geography quizzes, and picture quizzes." />
   <link rel="canonical" href="https://venvear.github.io/" />
   <title>Games — Andrii Raievnov</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -13,6 +13,63 @@
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="quiz-site-theme.css" />
+  <link rel="stylesheet" href="store-buttons.css" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Games by Andrii Raievnov",
+      "url": "https://venvear.github.io/",
+      "inLanguage": "en",
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Words Game Offline",
+            "url": "https://venvear.github.io/words-game/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Sugar Swarm",
+            "url": "https://venvear.github.io/sugar-swarm/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sandberry",
+            "url": "https://venvear.github.io/sandberry/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Flags Quiz: Around the World",
+            "url": "https://venvear.github.io/countries/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Fruits & Vegetables Quiz",
+            "url": "https://venvear.github.io/fruits/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "US States Quiz: Road Trip",
+            "url": "https://venvear.github.io/americas-states/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "US Presidents Quiz: Archives",
+            "url": "https://venvear.github.io/presidents/"
+          }
+        ]
+      }
+    }
+  </script>
 </head>
 <body class="page-quiz-site page-games-home">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -25,7 +82,7 @@
       <div class="brand">
         <span class="brand-mark" aria-hidden="true">AR</span>
         <div>
-          <p class="eyebrow">iOS</p>
+          <p class="eyebrow">iOS &amp; Android</p>
           <p class="brand-name">Games</p>
         </div>
       </div>
@@ -40,7 +97,7 @@
     <section class="showcase-hero" aria-labelledby="hero-title">
       <div class="showcase-copy">
         <div class="showcase-kicker">
-          <span>iPhone &amp; iPad</span>
+          <span>iPhone, iPad &amp; Android</span>
           <span>Arcade · Puzzles · Words · Quizzes</span>
         </div>
         <h1 id="hero-title">Pocket games with crisp, playful challenges.</h1>
@@ -117,15 +174,16 @@
             <div class="game-card-head">
               <img class="game-card-app-icon" src="words-game/assets/app-icon.png" width="72" height="72" alt="" decoding="async" />
               <div>
-                <h3 class="game-card-title">Words Game Offline</h3>
+                <h3 class="game-card-title"><a href="words-game/">Words Game Offline</a></h3>
                 <p class="game-card-sub">Word puzzle · offline play</p>
               </div>
             </div>
             <p class="game-card-desc">
-              Build dictionary nouns from the letters of one base word. Play offline in English, Russian, or Spanish.
+              Build dictionary nouns from the letters of one base word. Play offline in 12 languages.
             </p>
             <div class="game-card-actions">
-              <a class="btn" href="https://apps.apple.com/app/id6768779867" rel="noopener noreferrer">App Store</a>
+              <a class="btn store-button" href="https://apps.apple.com/app/id6768779867" aria-label="Words Game Offline on the App Store">App Store</a>
+              <span class="btn store-button store-coming-soon">Google Play <small>Coming soon</small></span>
               <a class="btn-outline" href="words-game/support/index.html">Support</a>
               <a class="btn-outline" href="words-game/privacy/index.html">Privacy</a>
             </div>
@@ -135,9 +193,9 @@
         <article class="game-card game-card--sugar-swarm">
           <div class="game-card-copy">
             <div class="game-card-head">
-              <img class="game-card-app-icon" src="sugar-swarm/assets/app-icon.png" width="64" height="64" alt="" decoding="async" />
+              <img class="game-card-app-icon" src="games/survivor-game-bf7bbb82.png" width="64" height="64" alt="" decoding="async" />
               <div>
-                <h3 class="game-card-title">Sugar Swarm</h3>
+                <h3 class="game-card-title"><a href="sugar-swarm/">Sugar Swarm</a></h3>
                 <p class="game-card-sub">Arcade · one-finger survivor</p>
               </div>
             </div>
@@ -145,7 +203,8 @@
               A brave pineapple runs through fruit gardens, pops the Sugar Horde, and picks one of three power-ups every level.
             </p>
             <div class="game-card-actions">
-              <a class="btn" href="https://apps.apple.com/app/id6842412853" rel="noopener noreferrer">App Store</a>
+              <a class="btn store-button" href="https://apps.apple.com/app/id6842412853" aria-label="Sugar Swarm on the App Store">App Store</a>
+              <span class="btn store-button store-coming-soon">Google Play <small>Coming soon</small></span>
               <a class="btn-outline" href="sugar-swarm/support/index.html">Support</a>
               <a class="btn-outline" href="sugar-swarm/privacy/index.html">Privacy</a>
             </div>
@@ -157,7 +216,7 @@
             <div class="game-card-head">
               <img class="game-card-app-icon" src="sandberry/assets/app-icon.png" width="64" height="64" alt="" decoding="async" />
               <div>
-                <h3 class="game-card-title">Sandberry</h3>
+                <h3 class="game-card-title"><a href="sandberry/">Sandberry</a></h3>
                 <p class="game-card-sub">Puzzle · pour sand, paint fruit</p>
               </div>
             </div>
@@ -165,7 +224,8 @@
               Pour colourful sand between jars on a shelf — a jar of one colour paints a pixel fruit. Calm, clever, no timers.
             </p>
             <div class="game-card-actions">
-              <a class="btn" href="sandberry/">Coming soon</a>
+              <span class="btn store-button store-coming-soon">App Store <small>Coming soon</small></span>
+              <a class="btn store-button" href="https://play.google.com/store/apps/details?id=com.venvear.sandjam" aria-label="Sandberry on Google Play">Google Play</a>
               <a class="btn-outline" href="sandberry/support/index.html">Support</a>
               <a class="btn-outline" href="sandberry/privacy/index.html">Privacy</a>
             </div>
@@ -177,7 +237,7 @@
             <div class="game-card-head">
               <img class="game-card-app-icon" src="countries/app-icon.png" width="64" height="64" alt="" decoding="async" />
               <div>
-                <h3 class="game-card-title">Flags Quiz: Around the World</h3>
+                <h3 class="game-card-title"><a href="countries/">Flags Quiz: Around the World</a></h3>
                 <p class="game-card-sub">188 countries · flags &amp; geography</p>
               </div>
             </div>
@@ -185,7 +245,8 @@
               Flags, country names, spelling mode, and a full country table — short sessions you can fit into a break.
             </p>
             <div class="game-card-actions">
-              <a class="btn" href="https://apps.apple.com/us/app/world-flags-master/id1453222715" rel="noopener noreferrer">App Store</a>
+              <a class="btn store-button" href="https://apps.apple.com/app/id1453222715" aria-label="Flags Quiz: Around the World on the App Store">App Store</a>
+              <a class="btn store-button" href="https://play.google.com/store/apps/details?id=com.venvear.quiz.countries" aria-label="Flags Quiz: Around the World on Google Play">Google Play</a>
               <a class="btn-outline" href="countries/support.html">Support</a>
               <a class="btn-outline" href="countries/privacy.html">Privacy</a>
             </div>
@@ -197,7 +258,7 @@
             <div class="game-card-head">
               <img class="game-card-app-icon" src="fruits/app-icon.png" width="64" height="64" alt="" decoding="async" />
               <div>
-                <h3 class="game-card-title">Fruits &amp; Vegetables Quiz</h3>
+                <h3 class="game-card-title"><a href="fruits/">Fruits &amp; Vegetables Quiz</a></h3>
                 <p class="game-card-sub">78 fruits &amp; vegetables · picture quiz</p>
               </div>
             </div>
@@ -205,7 +266,8 @@
               Four- and six-button rounds, spelling mode, and a collection table — short sessions to learn produce names.
             </p>
             <div class="game-card-actions">
-              <a class="btn" href="https://apps.apple.com/us/app/fruits-veges/id1454133208" rel="noopener noreferrer">App Store</a>
+              <a class="btn store-button" href="https://apps.apple.com/app/id1454133208" aria-label="Fruits &amp; Vegetables Quiz on the App Store">App Store</a>
+              <span class="btn store-button store-coming-soon">Google Play <small>Coming soon</small></span>
               <a class="btn-outline" href="fruits/support.html">Support</a>
               <a class="btn-outline" href="fruits/privacy.html">Privacy</a>
             </div>
@@ -217,7 +279,7 @@
             <div class="game-card-head">
               <img class="game-card-app-icon" src="americas-states/app-icon.png" width="64" height="64" alt="" decoding="async" />
               <div>
-                <h3 class="game-card-title">US States Quiz: Road Trip</h3>
+                <h3 class="game-card-title"><a href="americas-states/">US States Quiz: Road Trip</a></h3>
                 <p class="game-card-sub">50 states · maps &amp; flags</p>
               </div>
             </div>
@@ -225,7 +287,8 @@
               Match states to names, spelling practice, and a full table — built for quick geography drills.
             </p>
             <div class="game-card-actions">
-              <a class="btn" href="https://apps.apple.com/us/app/united-states-of-america-quiz/id1453606661" rel="noopener noreferrer">App Store</a>
+              <a class="btn store-button" href="https://apps.apple.com/app/id1453606661" aria-label="US States Quiz: Road Trip on the App Store">App Store</a>
+              <a class="btn store-button" href="https://play.google.com/store/apps/details?id=com.venvear.quiz.americasstates" aria-label="US States Quiz: Road Trip on Google Play">Google Play</a>
               <a class="btn-outline" href="americas-states/support.html">Support</a>
               <a class="btn-outline" href="americas-states/privacy.html">Privacy</a>
             </div>
@@ -237,7 +300,7 @@
             <div class="game-card-head">
               <img class="game-card-app-icon" src="presidents/app-icon.png" width="64" height="64" alt="" decoding="async" />
               <div>
-                <h3 class="game-card-title">US Presidents Quiz: Archives</h3>
+                <h3 class="game-card-title"><a href="presidents/">US Presidents Quiz: Archives</a></h3>
                 <p class="game-card-sub">Presidents · history quiz</p>
               </div>
             </div>
@@ -245,7 +308,8 @@
               Learn and recognize U.S. presidents with quick quiz rounds, names, portraits, and simple review practice.
             </p>
             <div class="game-card-actions">
-              <a class="btn" href="https://apps.apple.com/us/app/us-presidents-quiz/id1454923331" rel="noopener noreferrer">App Store</a>
+              <a class="btn store-button" href="https://apps.apple.com/app/id1454923331" aria-label="US Presidents Quiz: Archives on the App Store">App Store</a>
+              <span class="btn store-button store-coming-soon">Google Play <small>Coming soon</small></span>
               <a class="btn-outline" href="presidents/support.html">Support</a>
               <a class="btn-outline" href="presidents/privacy.html">Privacy</a>
             </div>

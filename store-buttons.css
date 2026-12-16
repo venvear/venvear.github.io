@@ -1,0 +1,63 @@
+.game-card-title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.game-card-title a:hover,
+.game-card-title a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.btn.store-button,
+.button.store-button {
+  min-height: 44px;
+}
+
+.btn.store-coming-soon,
+.button.store-coming-soon {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.12em;
+  padding-block: 0.3rem;
+  color: #d3ddf2;
+  background: #192237;
+  border-color: #394761;
+  box-shadow: none;
+  cursor: default;
+  transform: none;
+  line-height: 1.15;
+}
+
+.store-coming-soon small {
+  color: #b7c5df;
+  font-size: 0.75em;
+  font-weight: 600;
+}
+
+.game-back {
+  margin-bottom: 0.75rem;
+}
+
+.game-back a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  color: #c3d6fd;
+  text-underline-offset: 0.18em;
+}
+
+.store-note {
+  margin: 0.65rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.store-button:focus-visible,
+.game-back a:focus-visible,
+.game-card-title a:focus-visible {
+  outline: 2px solid #b5ceff;
+  outline-offset: 3px;
+}

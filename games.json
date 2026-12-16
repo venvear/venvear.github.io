@@ -8,7 +8,7 @@
         "en": "Sugar Swarm",
         "ru": "Sugar Swarm"
       },
-      "icon": "games/survivor-game.png",
+      "icon": "games/survivor-game-bf7bbb82.png",
       "app_store": "6842412853",
       "google_play": ""
     },
@@ -21,7 +21,7 @@
       },
       "icon": "games/sand-game.png",
       "app_store": "",
-      "google_play": ""
+      "google_play": "com.venvear.sandjam"
     },
     {
       "id": "words-game",
@@ -43,7 +43,7 @@
       },
       "icon": "games/quiz-countries.png",
       "app_store": "1453222715",
-      "google_play": ""
+      "google_play": "com.venvear.quiz.countries"
     },
     {
       "id": "quiz-fruits",
@@ -65,7 +65,7 @@
       },
       "icon": "games/quiz-states.png",
       "app_store": "1453606661",
-      "google_play": ""
+      "google_play": "com.venvear.quiz.americasstates"
     },
     {
       "id": "quiz-presidents",
