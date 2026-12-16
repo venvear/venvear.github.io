@@ -49,8 +49,8 @@
       "id": "quiz-fruits",
       "order": 50,
       "name": {
-        "en": "Fruits & Vegetables Quiz",
-        "ru": "Фрукты и овощи: квиз"
+        "en": "Fruits & Veges",
+        "ru": "Фрукты и овощи"
       },
       "icon": "games/quiz-fruits.png",
       "app_store": "1454133208",
@@ -74,7 +74,7 @@
         "en": "US Presidents Quiz: Archives",
         "ru": "Президенты США: архивы"
       },
-      "icon": "games/quiz-presidents.png",
+      "icon": "games/quiz-presidents-98c72e77.png",
       "app_store": "1454923331",
       "google_play": ""
     }
