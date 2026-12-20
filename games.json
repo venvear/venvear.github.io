@@ -20,7 +20,7 @@
         "ru": "Sandberry"
       },
       "icon": "games/sand-game.png",
-      "app_store": "",
+      "app_store": "6842413235",
       "google_play": "com.venvear.sandjam"
     },
     {
@@ -54,7 +54,7 @@
       },
       "icon": "games/quiz-fruits.png",
       "app_store": "1454133208",
-      "google_play": ""
+      "google_play": "com.venvear.quiz.fruits"
     },
     {
       "id": "quiz-states",
