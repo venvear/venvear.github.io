@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cubic Canyon privacy policy</title>
+  <meta name="description" content="How Cubic Canyon handles saved games, optional rewarded ads, statistics and crash reports on iOS and Android. Learn how to change your choices or contact the developer.">
+  <link rel="canonical" href="https://venvear.github.io/cubic-canyon/privacy/">
+  <link rel="icon" href="../assets/app-icon.png">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="../"><img src="../assets/app-icon.png" width="192" height="192" alt="">Cubic Canyon</a>
+    <nav aria-label="Cubic Canyon">
+      <a href="../../#games">All games</a>
+      <a href="../support/">Support</a>
+      <a href="./" aria-current="page">Privacy policy</a>
+    </nav>
+  </header>
+  <main class="document">
+    <nav class="contents" aria-label="Policy sections">
+      <img src="../assets/arrow3.webp" width="419" height="425" alt="">
+      <a href="#choices">Your choices</a>
+      <a href="#device">On your device</a>
+      <a href="#ads">Rewarded ads</a>
+      <a href="#analytics">Analytics</a>
+      <a href="#statistics">Game statistics</a>
+      <a href="#crashes">Crash reports</a>
+      <a href="#requests">Data requests</a>
+    </nav>
+    <article>
+      <h1>Privacy policy</h1>
+      <p>This policy covers Cubic Canyon 1.0.0 for iPhone, iPad and Android. The game is designed for players aged 13 and up. It requires no account and has no in-app purchases.</p>
+      <section id="choices">
+        <h2>Your choices</h2>
+        <p>At startup, the game checks your privacy choices through Google’s User Messaging Platform (UMP). Google may use approximate location, performance data and your interactions with the form to manage these choices. Whether you see a form depends on your region. The game checks the response before starting advertising, external analytics and crash reporting. Where consent is required for analytics and crash reporting, these services depend on that choice.</p>
+        <ul>
+          <li>Open <strong>Settings → Privacy settings</strong> in the game to revisit the form when Google makes that option available.</li>
+          <li>On iPhone and iPad, Apple’s App Tracking Transparency (ATT) prompt may ask for tracking permission. You can change it in your device’s privacy settings under <strong>Tracking</strong>. Declining lets you keep playing and prevents use of the iOS advertising identifier (IDFA).</li>
+          <li>On Android, your device’s ad privacy settings may let you reset or delete the advertising ID.</li>
+          <li>Where available, switch off <strong>Send game statistics</strong> in the game’s settings to stop our own statistics service and clear its pending event queue. This switch has no effect on advertising, third-party analytics or crash reporting.</li>
+        </ul>
+        <p>Changing your choices affects future collection. It cannot recall information already sent or already handed to a provider for delivery.</p>
+      </section>
+      <section id="device">
+        <h2>On your device</h2>
+        <p>Depending on your Android backup settings, your device may include game data in a cloud backup or transfer it to a new device. You can manage backups in your system settings.</p>
+        <p>The game stores your progress, active battle checkpoints, settings and privacy choices locally. It also keeps technical logs, an installation identifier generated at random, and events waiting to be sent. The game does not ask for your contacts, photos or precise location.</p>
+        <p>The game can download the list of our other games and their icons from venvear.github.io and cache them locally. This request is separate from analytics. The site host, GitHub Pages, receives connection information such as your IP address when your device requests files or visits these pages.</p>
+        <p>If you tap another game in <strong>All games</strong>, the store link includes a code identifying Cubic Canyon as the source of the visit. The link leaves out your installation identifier. When analytics is enabled, we may record which game you selected to measure interest in our other games.</p>
+      </section>
+      <section id="ads">
+        <h2>Optional rewarded ads</h2>
+        <p>Google AdMob provides videos that you can choose to watch for a second chance, a new set of perks or double the battle reward. There are no banner ads or automatic ads between battles.</p>
+        <p>The game may request a video in advance so it is ready when an offer appears. This can connect your device to Google even if you never watch a video. The game waits for the ad provider to confirm completion before granting a reward.</p>
+        <p>Google may collect and share device and advertising identifiers, approximate location derived from your IP address, app launches, taps, video views, crash logs and performance data. Google uses these for ad delivery, measurement, analytics and fraud prevention. Where permitted, Google may combine information across apps to personalize or measure ads. Choosing non-personalized ads still allows data processing for delivery, measurement and fraud prevention. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from partner apps</a>.</p>
+      </section>
+      <section id="analytics">
+        <h2>Gameplay analytics</h2>
+        <p>We use analytics to see where players get stuck and improve the game. Depending on the platform and build, the following services may receive gameplay events.</p>
+        <p><a href="https://www.gameanalytics.com/trust/privacy-notice">GameAnalytics</a> can receive a random installation identifier, session times, device and operating system details, app version, battle results, in-game currency events and ad interactions. The game leaves advertising identifiers out of these events. GameAnalytics receives your IP address with the request and may use it to estimate your country.</p>
+        <p><strong>Google Analytics for Firebase</strong> may process an app-instance identifier, device and app details, approximate location, sessions, screen views, gameplay events, settings changes, privacy responses, ad interactions and ad revenue. The game configures this integration with advertising storage and ad personalization disabled. Read <a href="https://policies.google.com/privacy">Google’s privacy policy</a> and Google’s collection details for <a href="https://support.google.com/analytics/answer/10285841">iPhone and iPad</a> and <a href="https://support.google.com/analytics/answer/11582702">Android</a>.</p>
+        <p>Gameplay events sent to Firebase and our own statistics service can include the mission, the number used to generate the battle, tutorial status, waves started and completed, carts stopped or missed, battle duration, whether you continued and the result. Privacy responses can include the status of the consent form and tracking permission.</p>
+      </section>
+      <section id="statistics">
+        <h2>Our game statistics service</h2>
+        <p>When enabled, our service uses Cloudflare to receive gameplay events. These can include the random installation identifier, session, app build, device model, language, operating system, startup time, screen visits, battle results, crystals earned or spent, save errors, settings changes, privacy responses, ad interactions and ad revenue.</p>
+        <p>Cloudflare receives your IP address and can use it to limit excessive requests. Our event database stores a country code derived from the connection and leaves out the IP address. The server is configured to clear raw event batches after about 30 days. We may keep downloaded event history and summary reports longer to compare versions and improve game balance.</p>
+      </section>
+      <section id="crashes">
+        <h2>Crash reports</h2>
+        <p>We use <a href="https://sentry.io/privacy/">Sentry</a> to diagnose crashes and software errors. Reports can include technical error details, device model, operating system, game version and build, language, the names of recent game events and a random installation identifier. We disable screenshots and Sentry’s default collection of personally identifiable information.</p>
+      </section>
+      <section id="requests">
+        <h2>Data requests and contact</h2>
+        <p>The game uses HTTPS to fetch the games list and send events to GameAnalytics. The advertising and Firebase services encrypt data in transit. How long service providers keep records depends on their policies and service settings. The 30-day period above applies only to raw batches on our statistics server.</p>
+        <p>Removing app data can erase your local progress. It does not delete records already sent to services. To ask about your data or request deletion, contact the developer, Andrii Raievnov.</p>
+        <div class="contact">
+          <p><a href="mailto:andrii.raievnov@gmail.com?subject=Cubic%20Canyon%20Privacy">andrii.raievnov@gmail.com</a></p>
+          <p>Include your platform, game version and approximate play dates. If you know your installation identifier, it can help locate the records. Without an account it may be difficult to identify a particular installation.</p>
+        </div>
+        <p>When you email us, we receive your email address, message and any attachments you choose to send so we can respond. Please leave out passwords, payment information and unrelated personal details.</p>
+      </section>
+    </article>
+  </main>
+  <footer>
+    <span>© 2026 Andrii Raievnov</span>
+    <nav aria-label="Game information"><a href="../">Cubic Canyon</a><a href="../support/">Support</a></nav>
+  </footer>
+</body>
+</html>
