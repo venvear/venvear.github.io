@@ -58,20 +58,20 @@
           <section id="device">
             <h2>On your device</h2>
             <p>Tail County keeps your campaign progress, checkpoints, game settings and privacy choice on your device. It also keeps technical logs and generates a random installation identifier. When sharing is on, events for our statistics service may wait in a local queue before being sent.</p>
-            <p>Depending on your Android backup settings, your device may include game data in a backup or transfer it to a new device. Clearing app data or deleting the game can erase local progress.</p>
+            <p>Depending on your iOS or Android settings, system backups (including iCloud Backup) and device transfers may include your progress and other local game data. Clearing app data or deleting the game can erase local progress.</p>
             <p>GitHub Pages hosts these support and privacy pages. When you open them, the host receives connection information such as your IP address.</p>
           </section>
 
           <section id="analytics">
             <h2>Firebase Analytics</h2>
-            <p>With your permission, Google Analytics for Firebase helps us understand how players progress and where they get stuck. It can process an app-instance identifier, device and app information, language, approximate location, sessions, screen visits and game events such as cases started or solved, upgrades and moves taken to solve a case.</p>
+            <p>With your permission, Google Analytics for Firebase helps us understand how players progress and where they get stuck. It can process an app-instance identifier, device and app information, network type, installation source on Android, language, approximate location, sessions, screen visits and game events such as cases started or solved, upgrades and moves taken to solve a case.</p>
             <p>The game configures Firebase without advertising identifiers and with advertising storage and ad personalization off. See <a href="https://policies.google.com/privacy">Google’s privacy policy</a>.</p>
           </section>
 
           <section id="statistics">
             <h2>Our game statistics service</h2>
             <p>With your permission, our service uses Cloudflare to receive events. These may include a random installation identifier, session, app version and build, device model, operating system, language, screen visits, case results, in-game currency earned or spent, and save errors. We use these events to improve game balance and find problems.</p>
-            <p>Cloudflare receives your IP address and can use it to limit excessive requests. Our event database stores a country code derived from the connection and does not store your IP address. The statistics server is configured to remove raw event batches after about 30 days. We may keep downloaded event history and aggregate reports longer to compare versions and improve the game.</p>
+            <p>Cloudflare receives your IP address and can use it to limit excessive requests. Our event database stores a country code derived from the connection and does not store your IP address. The statistics server is configured to remove raw event batches after about 30 days. We also process downloaded batches locally and normally summarize them after about 30 days. We may retain summaries and derived records longer to compare versions and improve the game.</p>
           </section>
 
           <section id="crashes">
@@ -123,20 +123,20 @@
           <section id="ru-device">
             <h2>На устройстве</h2>
             <p>Игра хранит на устройстве прогресс кампании, контрольные точки, настройки и ваш выбор приватности. Она также ведёт технические журналы и создаёт случайный идентификатор установки. Когда отправка разрешена, события для нашего сервиса статистики могут временно храниться в очереди на устройстве.</p>
-            <p>В зависимости от настроек Android система может включить данные игры в резервную копию или перенести их на новое устройство. Очистка данных приложения или удаление игры может стереть локальный прогресс.</p>
+            <p>В зависимости от настроек iOS или Android прогресс и другие локальные данные игры могут попасть в системную резервную копию, в том числе в iCloud, или перенестись на новое устройство. Очистка данных приложения или удаление игры может стереть локальный прогресс.</p>
             <p>Страницы поддержки и конфиденциальности размещены на GitHub Pages. Когда вы их открываете, хостинг получает сведения о подключении, в том числе IP-адрес.</p>
           </section>
 
           <section id="ru-analytics">
             <h2>Firebase Analytics</h2>
-            <p>С вашего разрешения Google Analytics for Firebase помогает нам понять, как игроки проходят игру и где у них возникают трудности. Сервис может обрабатывать идентификатор экземпляра приложения, сведения об устройстве и приложении, язык, примерное местоположение, сеансы, посещения экранов и игровые события, например начало и завершение дел, улучшения и количество ходов для раскрытия дела.</p>
+            <p>С вашего разрешения Google Analytics for Firebase помогает нам понять, как игроки проходят игру и где у них возникают трудности. На Android к таким сведениям относятся тип сети и источник установки. Сервис может обрабатывать идентификатор экземпляра приложения, сведения об устройстве и приложении, язык, примерное местоположение, сеансы, посещения экранов и игровые события, например начало и завершение дел, улучшения и количество ходов для раскрытия дела.</p>
             <p>В игре Firebase настроен без рекламных идентификаторов. Хранение рекламных данных и персонализация рекламы отключены. Подробнее в <a href="https://policies.google.com/privacy">политике конфиденциальности Google</a>.</p>
           </section>
 
           <section id="ru-statistics">
             <h2>Наш сервис игровой статистики</h2>
             <p>С вашего разрешения наш сервис получает события через Cloudflare. В них могут входить случайный идентификатор установки, сеанс, версия и сборка игры, модель устройства, операционная система, язык, посещения экранов, результаты дел, получение и расход игровой валюты и ошибки сохранения. По этим событиям мы настраиваем баланс и находим проблемы в игре.</p>
-            <p>Cloudflare получает ваш IP-адрес и может использовать его для ограничения слишком частых запросов. Наша база событий хранит код страны, определённый по подключению, и не хранит IP-адрес. Сервер статистики настроен на удаление исходных пакетов событий примерно через 30 дней. Мы можем дольше хранить выгруженную историю событий и сводные отчёты, чтобы сравнивать версии и улучшать игру.</p>
+            <p>Cloudflare получает IP-адрес и может использовать его для ограничения частоты запросов. Наша база событий хранит код страны, определённый по соединению, без IP-адреса. Примерно через 30 дней сервер удаляет исходные пакеты событий. Выгруженные пакеты мы также обрабатываем локально и обычно сводим в отчёты через 30 дней. Сводки и производные записи могут храниться дольше для сравнения версий и улучшения игры.</p>
           </section>
 
           <section id="ru-crashes">
