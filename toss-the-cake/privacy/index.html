@@ -21,7 +21,7 @@
 </section>
 <section id="device">
 <h2>On your device</h2>
-<p>Finished orders, best scores, stickers, daily order dates, your current attempt and settings stay on your device. This version removes the old technical event log. While statistics uploads are permitted and enabled, the game keeps events waiting to be sent in a local queue. System backups are managed by your device.</p>
+<p>Finished orders, best scores, stickers, daily order dates, your current attempt and settings stay on your device. The game also keeps a local technical event log, including before consent and when statistics uploads are off. System backups are managed by your device.</p>
 </section>
 <section id="ads">
 <h2>Optional rewarded ads</h2>
@@ -32,9 +32,9 @@
 </section>
 <section id="statistics">
 <h2>Optional game statistics</h2>
-<p>We send events over HTTPS to the developer’s own collector, hosted on Cloudflare, only after the platform’s consent check permits statistics and while <strong>Send game statistics</strong> is on.</p>
+<p>We send events over HTTPS to the developer’s own collector, hosted on Cloudflare, only after the platform’s consent check permits statistics and while <strong>Send game statistics</strong> is on. Some events recorded while the game was waiting for the consent check may be sent once it permits statistics.</p>
 <p>We use these events to improve the game and see where players get stuck. This version uses no GameAnalytics, Firebase or Sentry.</p>
-<p>Events may include a randomly generated installation ID, session IDs and timing, app version and build, platform, startup time, screen visits, privacy choices, settings changes, ad interactions and gameplay details such as order numbers, results and stars earned. The installation ID is separate from your advertising ID.</p>
+<p>Events may include a randomly generated installation ID, session IDs and timing, app version and build, platform, device model, language, startup time, screen visits, privacy choices, settings changes, ad interactions and gameplay details such as order numbers, results and stars earned. The installation ID is separate from your advertising ID.</p>
 <p>Cloudflare receives the connection’s IP address and may use it to limit excessive requests. The event database stores a country code derived from the connection, along with the events and the time they were received. It does not store the IP address or the request’s User-Agent header.</p>
 <p>Raw event batches are scheduled for deletion about 30 days after receipt. The server runs the cleanup daily after it creates summary reports. Summary statistics without installation IDs may be kept longer.</p>
 </section>
@@ -45,7 +45,7 @@
 </section>
 <section id="requests">
 <h2>Data requests and contact</h2>
-<p>Choose <strong>Reset progress</strong> in the game’s settings and confirm to erase your progress. Delete the app and its data to remove the settings and other local files. Events already sent to the collector follow the server’s retention schedule.</p>
+<p>Choose <strong>Reset progress</strong> in the game’s settings and confirm to erase your progress. Delete the app and its data to remove the settings, technical log and other local files. Events already sent to the collector follow the server’s retention schedule.</p>
 <p>For privacy questions or data requests, contact the developer, Andrii Raievnov. If you email us, we use your address, message and any attachments you send to respond. To request deletion of correspondence, write from the same address.</p>
 <a class="mail" href="mailto:andrii.raievnov@gmail.com?subject=Toss%20the%20Cake%20privacy" aria-label="Privacy questions">andrii.raievnov@gmail.com</a>
 </section>
